@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vote - Voting App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h2>Organization Voting</h2>
+    <p class="muted" id="userEmail">Checking user…</p>
+
+    <form id="votingForm">
+      <!-- Positions (each .position has a label and select) -->
+      <div class="position" data-pos="Chairman">
+        <label>Chairman</label>
+        <select required class="select-candidate"></select>
+      </div>
+
+      <div class="position" data-pos="Vice-Chairman">
+        <label>Vice-Chairman</label>
+        <select required class="select-candidate"></select>
+      </div>
+
+      <div class="position" data-pos="Secretariat">
+        <label>Secretariat</label>
+        <select required class="select-candidate"></select>
+      </div>
+
+      <div class="position" data-pos="1st Finance">
+        <label>1st Finance</label>
+        <select required class="select-candidate"></select>
+      </div>
+
+      <div class="position" data-pos="2nd Finance">
+        <label>2nd Finance</label>
+        <select required class="select-candidate"></select>
+      </div>
+
+      <div class="position" data-pos="Information">
+        <label>Information</label>
+        <select required class="select-candidate"></select>
+      </div>
+
+      <div class="position" data-pos="Special Projects">
+        <label>Special Projects</label>
+        <select required class="select-candidate"></select>
+      </div>
+
+      <div class="position" data-pos="Ways and Means">
+        <label>Ways and Means</label>
+        <select required class="select-candidate"></select>
+      </div>
+
+      <div class="form-row">
+        <button id="submitVote" class="primary" type="submit">Submit Vote</button>
+        <button id="logoutBtn" type="button" class="secondary">Logout</button>
+      </div>
+    </form>
+
+    <p id="voteMessage" class="muted"></p>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
